@@ -1,5 +1,3 @@
-Osso-Test-Install
-=================
 
 Osso cape for Beaglebone black preinstalled Debian GNU/Linux for tests.
 
