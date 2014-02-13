@@ -1,7 +1,6 @@
-
 Osso cape for Beaglebone black preinstalled Debian GNU/Linux for tests.
 
-**WARNING:** this will install a debian system in the internal eMMC, backup any data before to proceed!!!
+**WARNING:** this will install a debian system in the internal eMMC, backup any data before to proceeding!!!
 
 
 Download the Ossotest.img.xz and copy the disk image on a microSD card of 4 or more gygabytes with
