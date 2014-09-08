@@ -25,6 +25,10 @@ We provide:
 ![Osso board](https://raw.githubusercontent.com/unixmedia/Osso/master/images/Osso3_650x450-INPUTS.jpg)
 
 ## Opto-insulated configuration
-## Non-opto insulated configuration
-## Self powered opto-insulated configuration
+Uses TLP521-4x ICs in the two dip16 sockets as on the image, no resistors are needed. You will need to put 2 to 24 Volts on the input to change input status.
 
+## Non-opto insulated configuration
+Uses 4116R-LF ICs in the two dip16 sockets as on the image, no resistors are needed. It will change input status on short.
+
+## Self powered opto-insulated configuration
+Uses TLP521-4x ICs in the two dip16 sockets as on the image, you will need also to solder the 4 resistors in the blue evidences zone in the image. It will change input status on short.
