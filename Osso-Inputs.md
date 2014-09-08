@@ -22,6 +22,8 @@ We provide:
 * 2x 4116-R LF resistors array
 * 8x TH ceramic resistors
 
+![Osso board](images/Osso2_650x450-INPUTS.jpg)
+
 ## Opto-insulated configuration
 ## Non-opto insulated configuration
 ## Self powered opto-insulated configuration
