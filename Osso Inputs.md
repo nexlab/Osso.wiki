@@ -14,5 +14,15 @@ Switch from one to another on Osso is easy: you just need to swap some IC, and i
 
 Inputs on Osso are organized in groups of 4: from 1 to 4 and from 5 to 8. Different groups can be used in different modes.
 
+With Osso we provide also a couple of ICs and 8 resistors, so, you don't need any other spare component.
 
+We provide: 
+
+* 2x DIP16 TLP521-4x opto-decoupler 
+* 2x 4116-R LF resistors array
+* 8x TH ceramic resistors
+
+## Opto-insulated configuration
+## Non-opto insulated configuration
+## Self powered opto-insulated configuration
 
