@@ -22,6 +22,8 @@ We provide:
 * 2x 4116-R LF resistors array
 * 8x TH ceramic resistors
 
+By default, if nor otherwise requested, we mount on Osso the array resistors for non-opto isolated inputs.
+
 ![Osso board](https://raw.githubusercontent.com/unixmedia/Osso/master/images/Osso3_650x450-INPUTS.jpg)
 
 ## Opto-insulated configuration
