@@ -5,7 +5,7 @@ Osso cape for Beaglebone black preinstalled Debian GNU/Linux for tests.
 
 Download the Ossotest.img.xz and copy the disk image on a microSD card of 4 or more gygabytes with
 
-`wget http://www.unixmedia.net/Ossotest.img.xz`
+`wget http://www.nexlab.net/Ossotest.img.xz`
 
 `xzcat | dd of=/dev/sdX`
 
