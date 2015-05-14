@@ -8,19 +8,16 @@ If you want to have a simple "open close" circuit, with a clean contact like a s
 
 If you need to push current to the inputs, opto-insulated is your right choice, so, you can put from 2 to 24V DC voltage on the digital inputs.
 
-If you need a simple open/close circuit but you are fighting with interferences and long distance, it's better to use a self-powered opto-insulated input type.
-
 Switch from one to another on Osso is easy: you just need to swap some IC, and in the last case to solder 8 resistors.
 
 Inputs on Osso are organized in groups of 4: from 1 to 4 and from 5 to 8. Different groups can be used in different modes.
 
-With Osso we provide also a couple of ICs and 8 resistors, so, you don't need any other spare component.
+With Osso we provide also a couple of ICs, so, you don't need any other spare component.
 
 We provide: 
 
 * 2x DIP16 TLP521-4x opto-decoupler 
 * 2x 4116-R LF resistors array
-* 8x TH ceramic resistors
 
 By default, if nor otherwise requested, we mount on Osso the array resistors for non-opto isolated inputs.
 
