@@ -27,10 +27,9 @@ By default, if nor otherwise requested, we mount on Osso the array resistors for
 ![Osso board](https://raw.githubusercontent.com/unixmedia/Osso/master/images/Osso3_650x450-INPUTS.jpg)
 
 ## Opto-insulated configuration
-Uses TLP521-4x ICs in the two dip16 sockets as on the image, no resistors are needed. You will need to put 2 to 24 Volts on the input to change input status.
+Uses TLP521-4x ICs in the two dip16 sockets as on the image, no resistors are needed. You will need to put 2 to 24 Volts on the input to change input status ( resistors on inputs are for max 250mW! )
 
 ## Non-opto insulated configuration
 Uses 4116R-LF ICs in the two dip16 sockets as on the image, no resistors are needed. It will change input status on short.
 
-## Self powered opto-insulated configuration
-Uses TLP521-4x ICs in the two dip16 sockets as on the image, you will need also to solder the 4 resistors in the blue evidences zone in the image. It will change input status on short.
+
