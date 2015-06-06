@@ -1,1 +1,1 @@
-Welcome to the Osso wiki!
+Osso Wiki has moved to https://git.nexlab.net/nexlab/Osso/wikis/home
